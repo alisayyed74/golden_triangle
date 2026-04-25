@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/* Slow Zoom Animation */
+@keyframes slowZoom {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.08); }
+}
+
+.animate-slowZoom {
+  animation: slowZoom 20s ease-in-out infinite alternate;
+}
+
+/* Cloud Move Animation (optional future use) */
+@keyframes cloudMove {
+  0% { transform: translateX(-15%); }
+  100% { transform: translateX(15%); }
+}
+
+.animate-cloudMove {
+  animation: cloudMove 50s linear infinite alternate;
+}
+
+/* PARALLAX */
+.parallax-bg {
+  background-attachment: fixed;
+}
+
+/* GOLDEN GLOW */
+.glow-card {
+  transition: all 0.4s ease;
+}
+
+.glow-card:hover {
+  box-shadow: 0 0 25px rgba(255, 200, 0, 0.6);
+  transform: translateY(-8px);
+}
+
+/* FADE IN */
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-in-card {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.fade-in-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.wave {
+  position: relative;
+  width: 100%;
+  height: 120px;
+  background: url("https://svgshare.com/i/uYp.svg");
+  background-size: cover;
+  animation: wave 8s linear infinite;
+}
+
+@keyframes wave {
+  from {
+    background-position-x: 0;
+  }
+  to {
+    background-position-x: 1000px;
+  }
+}
